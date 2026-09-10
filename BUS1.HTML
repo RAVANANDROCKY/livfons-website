@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>APM Bus Booking - Home</title>
+
+    <link rel="stylesheet" href="MTM.CSS">
+    <link rel="Icon" href="../IMA/APM.png">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        <span>APM</span> BUS
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+
+        <li>
+            <a href="index.html" class="active">Home</a>
+        </li>
+
+        <li>
+            <a href="about.html">About</a>
+        </li>
+
+        <li>
+            <a href="services.html">Services</a>
+        </li>
+
+        <li>
+            <a href="routes.html">Routes</a>
+        </li>
+
+        <li>
+            <a href="contact.html">Contact</a>
+        </li>
+
+    </ul>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+</nav>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>
+            Travel With APM
+        </h1>
+
+        <p>
+            Book your bus tickets easily and travel safely,
+            comfortably and affordably.
+        </p>
+
+        <a href="#booking" class="btn">
+            Book Your Bus
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= BOOKING SECTION ================= -->
+
+<section class="booking" id="booking">
+
+    <h2>Search & Book Your Bus</h2>
+
+    <form id="bookingForm">
+
+        <div class="booking-grid">
+
+            <div class="input-box">
+
+                <label>From</label>
+
+                <select id="from" required>
+
+                    <option value="">
+                        Select City
+                    </option>
+
+                    <option>Hyderabad</option>
+                    <option>Vijayawada</option>
+                    <option>Visakhapatnam</option>
+                    <option>Tirupati</option>
+                    <option>Bengaluru</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="input-box">
+
+                <label>To</label>
+
+                <select id="to" required>
+
+                    <option value="">
+                        Select City
+                    </option>
+
+                    <option>Hyderabad</option>
+                    <option>Vijayawada</option>
+                    <option>Visakhapatnam</option>
+                    <option>Tirupati</option>
+                    <option>Bengaluru</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="input-box">
+
+                <label>Journey Date</label>
+
+                <input
+                    type="date"
+                    id="date"
+                    required
+                >
+
+            </div>
+
+
+            <div class="input-box">
+
+                <label>Passengers</label>
+
+                <select id="passengers">
+
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+
+                </select>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="search-btn"
+            >
+                Search Bus
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <div
+        id="bookingResult"
+        class="result"
+    ></div>
+
+</section>
+
+
+<!-- ================= WHY APM ================= -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <h2>Why Choose APM?</h2>
+
+        <p>
+            We make your journey simple and comfortable.
+        </p>
+
+    </div>
+
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div class="icon">
+                🚌
+            </div>
+
+            <h3>Comfortable Buses</h3>
+
+            <p>
+                Travel in clean and comfortable buses
+                with modern facilities.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">
+                🔒
+            </div>
+
+            <h3>Safe Journey</h3>
+
+            <p>
+                Passenger safety is our first priority
+                throughout your journey.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">
+                🎫
+            </div>
+
+            <h3>Easy Booking</h3>
+
+            <p>
+                Search buses and book your tickets
+                quickly and easily.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+
+            <h3>APM Bus Booking</h3>
+
+            <p>
+                Safe, comfortable and reliable bus travel.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="routes.html">Routes</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>Contact</h3>
+
+            <p>📞 +91 98765 43210</p>
+
+            <p>✉ support@apmbus.com</p>
+
+            <p>📍 Hyderabad, Telangana</p>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 APM Bus Booking | All Rights Reserved
+
+    </div>
+
+</footer>
+
+
+<script src="MTM.JS"></script>
+
+</body>
+</html>
